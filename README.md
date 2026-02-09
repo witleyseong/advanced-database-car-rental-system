@@ -2,6 +2,10 @@
 
 This is a database system developed using **Python (Tkinter)**, **SQLite**, and **XML** to manage a car rental business. It allows staff to handle customers, rentals, payments, vehicles, branches, and more, using a simple desktop interface.
 
+## Project Context
+This project was developed in **2024** as part of the **QHO541 – Advanced Database Systems** module at **Solent University**.  
+Its main objective was to demonstrate database design, SQL logic, and database-driven application development.
+
 ---
 
 ## Requirements
